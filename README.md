@@ -20,11 +20,11 @@ Pip (Python package installer)
 Installation & Setup
 
 bash
-# Windows
+Windows
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
-# macOS/Linux
+ macOS/Linux
 python3 -m venv .venv
 source .venv/bin/activate
 Install required dependencies:
@@ -41,6 +41,8 @@ Use the top navigation bar to switch between different testing modules (Concrete
 Enter your raw laboratory data into the input fields.
 Click " Calculate All" to process the data and view the results in the summary table and chart.
 Click " Save to Log" to store the current test record.
+
+
 Project Structure
 CELTIS/
 ├── celtis/                 # Main application package
