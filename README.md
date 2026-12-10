@@ -18,7 +18,7 @@ Python 3.8+ (Tested up to 3.11)
 Pip (Python package installer)
 
 Installation & Setup
-
+git clone https://github.com/Otieno00/CELTIS-V1.git
 bash
 Windows
 python -m venv .venv
