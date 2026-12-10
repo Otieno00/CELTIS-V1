@@ -61,9 +61,5 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 👤 Author
 Cyril (Otieno00)
 
-GitHub: @Cyril540
+GitHub: @Otieno00
 
-
-
-
-📂 Project Structure
