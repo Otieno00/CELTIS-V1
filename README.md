@@ -45,15 +45,15 @@ Click " Save to Log" to store the current test record.
 
 Project Structure
 CELTIS/
-├── celtis/                 # Main application package
-│   ├── app.py              # Main Tkinter application window
-│   ├── main.py             # Entry point logic
-│   ├── ui/                 # Base UI components and themes
-│   └── tests/              # Individual test modules (soil_tabs.py, etc.)
-├── run_celtis.py           # Launcher script
-├── test_db.py              # Database testing script
-├── .gitignore              # Git ignore file
-└── README.md               # Project documentation
+├── celtis/                 
+│   ├── app.py             
+│   ├── main.py             
+│   ├── ui/                 
+│   └── tests/              
+├── run_celtis.py          
+├── test_db.py             
+├── .gitignore             
+└── README.md               
 
 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
